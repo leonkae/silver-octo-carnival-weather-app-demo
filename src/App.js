@@ -1,11 +1,11 @@
 // import logo from "./logo.svg";
 import "./App.css";
 
-function App() 
+function App() {
   return (
     <div>
       <h1>My Weather App</h1>
-    </div
+    </div>
   );
 }
 
